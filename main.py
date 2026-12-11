@@ -25,7 +25,7 @@ SUPABASE_KEY = os.environ.get("SUPABASE_KEY")
 supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY) if SUPABASE_URL and SUPABASE_KEY else None
 
 # Lista cerrada de 16 arquetipos oficiales + categoría "Rol híbrido"
-# NOMBRES UNIFICADOS CON LA TABLA DE LA MONOGRAFÍA (Punto 4 de Claude)
+# NOMBRES UNIFICADOS CON LA TABLA DE LA MONOGRAFÍ
 ARQUETIPOS_VALIDOS = [
     "Data Analyst",
     "Data Engineer",
@@ -38,9 +38,9 @@ ARQUETIPOS_VALIDOS = [
     "AI Evaluation Engineer",
     "AI Safety / Red Team Engineer",
     "AI Architect",
-    "AI Platform Engineer",          # <-- Unificado
+    "AI Platform Engineer",          
     "AI Product Manager",
-    "AI Consultant / Architect",     # <-- Unificado
+    "AI Consultant / Architect",     
     "Forward Deployed Engineer",
     "AI Enablement Specialist",
     "Rol híbrido",
